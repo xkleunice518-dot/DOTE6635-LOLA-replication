@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: lola-replication
+Version: 0.1.0
+Summary: Self-written replication code for LOLA (Marketing Science).
+Requires-Python: >=3.10
